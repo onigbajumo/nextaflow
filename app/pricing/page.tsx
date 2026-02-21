@@ -1,0 +1,79 @@
+import { IoCheckmarkCircle } from "react-icons/io5";
+import { plans } from "@/utils/constant";
+import Title from "../../components/title";
+import Button from "../../components/button";
+import Cta from "@/components/ui/cta";
+import { AnimatedItem } from "@/components/animatedItem";
+
+
+
+export default function Pricing() {
+  return (
+    <section className="pt-[10rem]">
+      <div className="text-center">
+        <Title text="PRICING PLANS" />
+        <AnimatedItem index={0} delay={0.05}>
+          <h2 className="md:text-4xl text-3xl font-[400] text-(--tertiary)">
+            Simple Plans That Grow With You
+          </h2>
+        </AnimatedItem>
+        <AnimatedItem index={1} delay={0.1}>
+          <p className="text-[15px] font-[300] pt-2 text-gray-300">
+            Nextaflow gives you everything you need to run your business in one
+            system.
+          </p>
+        </AnimatedItem>
+      </div>
+      <div className="max-w-7xl mt-20 mx-auto grid lg:grid-cols-3 md:grid-cols-2 gap-4 px-6">
+        {plans.map((plan, index) => (
+          <div
+            key={index}
+            className="bg-white/3 rounded-2xl p-10 flex flex-col justify-between border border-[#6366f1]"
+          >
+            {/* Top Content */}
+            <div>
+              <h3 className="text-xl text-(--tertiary) font-[400] tracking-wide mb-2">
+                {plan.name}
+              </h3>
+
+              <p className="text-gray-300 mb-6 font-[300]">{plan.subtitle}</p>
+
+              <div className="mb-8">
+                <span className="text-5xl font-[500] text-(--primary) tracking-tighter">
+                  {plan.price}
+                </span>
+                <span className="text-gray-300 text-lg ml-2 font-[200]">
+                  / month
+                </span>
+              </div>
+
+              <h4 className="font-[400] text-white mb-4">What you get:</h4>
+
+              <ul className="space-y-2 mb-8">
+                {plan.features.map((feature, i) => (
+                  <li key={i} className="flex items-center gap-3">
+                    <IoCheckmarkCircle className="text-[#6366f1]" size={20} />
+                    <span className="text-gray-300 text-[14px] font-[200]">
+                      {feature}
+                    </span>
+                  </li>
+                ))}
+              </ul>
+
+              <p className="text-gray-300 font-[300] text-[12px] italic mb-6">
+                {plan.note}
+              </p>
+            </div>
+
+            {/* Button */}
+            <Button variant="outline" className="text-[var(--tertiary)]">
+              Choose Growth Plan
+            </Button>
+          </div>
+        ))}
+      </div>
+      <hr className="border-t border-white/7 my-12" />
+      <Cta />
+    </section>
+  );
+}
