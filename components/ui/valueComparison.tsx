@@ -3,13 +3,13 @@ import { IoCheckmarkCircle } from "react-icons/io5";
 
 export default function ValueComparison() {
   return (
-    <section className="md:py-20 py-16 bg-black">
+    <section className="md:py-20 py-16">
       <div className="max-w-6xl mx-auto text-center md:px-6 px-4">
         <p className="text-[#6366f1] tracking-widest text-sm font-light uppercase mb-2">
           Value Comparison
         </p>
 
-        <h2 className="text-3xl md:text-4xl font-light text-[var(--tertiary)] mb-4">
+        <h2 className="text-2xl md:text-4xl font-light text-[var(--tertiary)] mb-4">
           Stop Wasting Money on 15+ Different Tools
         </h2>
 

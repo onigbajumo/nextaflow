@@ -10,7 +10,7 @@ export default function Services() {
       <div className="text-center">
         <Title text="Our Services" />
         <AnimatedItem index={0} delay={0.05}>
-          <p className="text-[var(--tertiary)] lg:text-4xl text-3xl font-[400] mb-10 md:max-w-2xl mx-auto">
+          <p className="text-[var(--tertiary)] lg:text-4xl text-2xl font-[400] mb-10 md:max-w-2xl mx-auto">
             The All-In-One Growth Engine to Automate, Advertise, and Scale Your
             Business
           </p>

@@ -5,8 +5,8 @@ import { AnimatedItem } from "../animatedItem";
 export default function Cta() {
   return (
     <>
-      <hr className="border-t border-white/7 lg:my-12" />
-      <section className="cta px-6 rounded-[30px] lg:mt-[10rem]">
+      <hr className="border-t border-white/7 my-12" />
+      <section className="cta px-6 rounded-[30px] mt-[10rem]">
         <div className="">
           <div className="py-10 text-center">
             <AnimatedItem index={0} delay={0.05}>

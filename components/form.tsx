@@ -194,11 +194,11 @@ export default function Form() {
             <Button
               type="submit"
               variant="primary"
-              className=" mt-6 font-[500] w-full"
+              className=" mt-6 font-[500] py-3 w-full"
               isLoading={signupMutation.isPending}
               disabled={signupMutation.isPending}
             >
-              Submit
+              {signupMutation.isPending ? "Submitting..." : "Submit"}
             </Button>
 
             <p className="text-center text-[#1a1a1a] font-[300] text-sm my-2">

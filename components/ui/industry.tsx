@@ -27,7 +27,7 @@ export default function Industry() {
         {/* RIGHT CONTENT */}
         <div>
           <AnimatedItem index={0} delay={0.05}>
-            <h2 className="text-3xl md:text-4xl font-[400] text-(--tertiary) mb-6">
+            <h2 className="text-2xl md:text-4xl font-[400] text-(--tertiary) mb-6 md:max-w-lg">
               Built for Businesses That Are Ready to Scale
             </h2>
           </AnimatedItem>
@@ -45,20 +45,18 @@ export default function Industry() {
               const Icon = item.icon;
 
               return (
-                <AnimatedItem key={index} index={index} delay={0.25 * index}>
-                  <div
-                    key={item.name}
-                    className="flex items-center gap-3 rounded-xl bg-white/3 backdrop-blur-md px-5 py-1 shadow-sm border border-white/6"
-                  >
-                    <div className="h-10 w-10 flex items-center justify-center rounded-lg bg-[#0f1b19]">
-                      <Icon className="text-(--primary) text-xl" />
-                    </div>
-
-                    <span className="text-(--tertiary) font-[300]">
-                      {item.name}
-                    </span>
+                <div
+                  key={item.name}
+                  className="flex items-center gap-3 rounded-xl bg-white/3 backdrop-blur-md px-5 py-1 shadow-sm border border-white/6"
+                >
+                  <div className="h-10 w-10 flex items-center justify-center rounded-lg bg-[#0f1b19]">
+                    <Icon className="text-(--primary) text-xl" />
                   </div>
-                </AnimatedItem>
+
+                  <span className="text-(--tertiary) font-[300]">
+                    {item.name}
+                  </span>
+                </div>
               );
             })}
           </div>

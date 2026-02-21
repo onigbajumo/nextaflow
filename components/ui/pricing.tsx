@@ -10,7 +10,7 @@ export default function Pricing() {
       <div className="text-center">
         <Title text="PRICING PLANS" />
         <AnimatedItem index={0} delay={0.05}>
-          <h2 className="lg:text-4xl text-3xl font-[400] text-(--tertiary)">
+          <h2 className="lg:text-4xl text-2xl font-[400] text-(--tertiary)">
             Simple Plans That Grow With You
           </h2>
         </AnimatedItem>

@@ -10,28 +10,19 @@ import { HiMenu, HiX } from "react-icons/hi";
 
 export default function Navbar() {
   const pathname = usePathname();
-  const [scrolled, setScrolled] = useState(false);
   const [menuOpen, setMenuOpen] = useState(false);
-
-  useEffect(() => {
-    const handleScroll = () => {
-      setScrolled(window.scrollY > 50);
-    };
-
-    window.addEventListener("scroll", handleScroll);
-    return () => window.removeEventListener("scroll", handleScroll);
-  }, []);
 
   return (
     <>
       <nav
         className={`
-          fixed top-0 inset-x-0 z-60
+          fixed top-0 inset-x-0 z-30
+          bg-[#0f1b19]
           flex items-center justify-between
           px-4 md:px-6
           h-20
           transition-all duration-500
-          ${scrolled ? "bg-[#0f1b19]" : "bg-transparent"}
+          
         `}
       >
         {/* Logo */}
@@ -80,7 +71,7 @@ export default function Navbar() {
         {/* Mobile Menu Button */}
         <button
           onClick={() => setMenuOpen(true)}
-          className="lg:hidden text-white text-3xl"
+          className={`lg:hidden text-white text-3xl ${menuOpen ? "hidden" : "block"}`}
         >
           <HiMenu />
         </button>
@@ -90,23 +81,27 @@ export default function Navbar() {
       {menuOpen && (
         <div
           onClick={() => setMenuOpen(false)}
-          className="fixed inset-0 bg-black/50 z-40"
+          className="fixed inset-0 bg-black/50 z-40 lg:hidden"
         />
       )}
 
       {/* Mobile Slide Menu */}
       <div
         className={`
-          fixed top-0 right-0 h-full w-72 bg-[#0f1b19] z-50
+          fixed top-0 right-0 h-full w-72 bg-[#0f1b19] z-50 lg:hidden
           transform transition-transform duration-500 ease-in-out
           ${menuOpen ? "translate-x-0" : "translate-x-full"}
+          flex flex-col
         `}
       >
         {/* Close Button */}
         <div className="flex justify-end p-4">
           <button
-            onClick={() => setMenuOpen(false)}
-            className="text-white text-3xl"
+            onClick={(e) => {
+              e.stopPropagation();
+              setMenuOpen(false);
+            }}
+            className="text-white text-3xl focus:outline-none"
           >
             <HiX />
           </button>
