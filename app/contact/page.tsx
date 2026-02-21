@@ -1,8 +1,10 @@
 "use client";
-import Form from "@/components/form";
+import dynamic from "next/dynamic";
 import RightContact from "@/components/rightContact";
 import Title from "@/components/title";
 
+
+const Form = dynamic(() => import("../../components/form"), { ssr: false });
 export default function Contact() {
   return (
     <section className="py-20 pt-[10rem]">
