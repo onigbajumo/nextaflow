@@ -6,7 +6,7 @@ export default function RightContact() {
       <div>
         <div className="border-b border-white/10 pb-10">
           <AnimatedItem index={0} delay={0.05}>
-            <h1 className="text-3xl lg:text-4xl font-[400] text-(--tertiary) leading-tight mb-12">
+            <h1 className="text-2xl lg:text-4xl font-[400] text-(--tertiary) leading-tight mb-12">
               We Are Always Ready To Help You And Answer Your Questions
             </h1>
           </AnimatedItem>

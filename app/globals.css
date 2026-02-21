@@ -19,13 +19,13 @@ body {
 
 
 .cta {
-    height: 350px;
+    height: 380px;
     background: 
         linear-gradient(
-            rgba(15, 27, 25, 0.4),
-            rgba(15, 27, 25, 0.9)
+            rgba(0, 0, 0, 0.5),
+            rgba(0, 0, 0, 0.9)
         ),
-        url("../public/images/yellow.png");
+        url("../public/images/pngree.png");
         
     background-repeat: no-repeat;
     background-size: cover;

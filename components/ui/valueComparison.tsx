@@ -9,7 +9,7 @@ export default function ValueComparison() {
           Value Comparison
         </p>
 
-        <h2 className="text-3xl md:text-4xl font-light text-[var(--tertiary)] mb-4">
+        <h2 className="text-2xl md:text-4xl font-light text-[var(--tertiary)] mb-4">
           Stop Wasting Money on 15+ Different Tools
         </h2>
 
