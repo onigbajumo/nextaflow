@@ -1,10 +1,11 @@
 import { beliefs } from "@/utils/constant";
 import { IoCheckmarkCircle } from "react-icons/io5";
+import { AnimatedItem } from "@/components/animatedItem";
 import Title from "../../components/title";
 import Image from "next/image";
 import Cta from "@/components/ui/cta";
 import AboutServices from "@/components/aboutServices";
-import { AnimatedItem } from "@/components/animatedItem";
+
 export default function About() {
   return (
     <section className="pt-[10rem]">

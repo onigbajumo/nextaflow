@@ -1,9 +1,12 @@
 import { services } from "@/utils/constant";
+import { AnimatedItem } from "@/components/animatedItem";
 import Image from "next/image";
 import Title from "../../components/title";
+import Link from "next/link";
 import Button from "../../components/button";
 import Cta from "@/components/ui/cta";
-import { AnimatedItem } from "@/components/animatedItem";
+
+
 export default function Services() {
   return (
     <section className="pt-[10rem]">
@@ -69,9 +72,11 @@ export default function Services() {
             </div>
 
             {/* Button */}
-            <Button variant="outline" className="text-[var(--tertiary)]">
-              Book a Demo
-            </Button>
+            <Link href="https://link.nextaflow.net/widget/booking/XchFTkMnL0ZY5QnwUtWN">
+              <Button variant="outline" className="text-[var(--tertiary)] w-full">
+                Book a Demo
+              </Button>
+            </Link>
           </div>
         ))}
       </div>

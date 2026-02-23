@@ -1,11 +1,11 @@
 "use client";
+import { FaTwitter, FaInstagram, FaLinkedin } from "react-icons/fa";
+import { MdLocationOn, MdEmail, MdPhone } from "react-icons/md";
+import { AnimatedItem } from "../animatedItem";
 import Button from "../button";
 import Image from "next/image";
 import logo from "@/public/images/Nextaflow.png";
 import Link from "next/link";
-import { FaTwitter, FaInstagram, FaLinkedin } from "react-icons/fa";
-import { MdLocationOn, MdEmail, MdPhone } from "react-icons/md";
-import { AnimatedItem } from "../animatedItem";
 
 
 export default function Footer() {

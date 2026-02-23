@@ -1,8 +1,9 @@
 import { IoCheckmarkCircle } from "react-icons/io5";
 import { plans } from "@/utils/constant";
+import { AnimatedItem } from "../animatedItem";
 import Button from "../button";
 import Title from "../title";
-import { AnimatedItem } from "../animatedItem";
+
 
 export default function Pricing() {
   return (
