@@ -1,6 +1,7 @@
 import { industries } from "@/utils/constant";
-import Image from "next/image";
 import { AnimatedItem } from "../animatedItem";
+import Image from "next/image";
+
 
 export default function Industry() {
   return (

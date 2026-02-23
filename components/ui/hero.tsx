@@ -1,9 +1,9 @@
+import { AnimatedItem } from "../animatedItem";
 import Image from "next/image";
 import AvatarGroup from "../avatarGroup";
 import Button from "../button";
 import Stats from "../stats";
 import Link from "next/link";
-import { AnimatedItem } from "../animatedItem";
 
 export default function Hero() {
   return (
@@ -33,9 +33,16 @@ export default function Hero() {
           <AnimatedItem index={3} delay={0.25}>
             {/* button */}
             <div className="flex gap-6">
-              {/* <Button variant="primary" className="md:w-[200px] w-full">Get Free Consultation</Button> */}
+              <Link href="http://free.nextaflow.net/">
+                <Button variant="primary" className="w-full">
+                  Get Free Trial
+                </Button>
+              </Link>
+
               <Link href="/services">
-                <Button variant="primary">Explore Solutions</Button>
+                <Button variant="outline" className="w-full">
+                  Explore Solutions
+                </Button>
               </Link>
             </div>
           </AnimatedItem>

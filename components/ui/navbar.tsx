@@ -1,12 +1,13 @@
 "use client";
-import { useEffect, useState } from "react";
+import { useState } from "react";
 import { navLinks } from "@/utils/constant";
 import { usePathname } from "next/navigation";
+import { HiMenu, HiX } from "react-icons/hi";
 import Link from "next/link";
 import Image from "next/image";
 import logo from "@/public/images/Nextaflow.png";
 import Button from "../button";
-import { HiMenu, HiX } from "react-icons/hi";
+
 
 export default function Navbar() {
   const pathname = usePathname();

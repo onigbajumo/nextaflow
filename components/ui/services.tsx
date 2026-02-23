@@ -1,8 +1,11 @@
 import { services } from "@/utils/constant";
+import { AnimatedItem } from "../animatedItem";
 import Image from "next/image";
 import Title from "../title";
 import Button from "../button";
-import { AnimatedItem } from "../animatedItem";
+import Link from "next/link";
+
+
 export default function Services() {
   return (
     <section className="py-24">
@@ -10,8 +13,8 @@ export default function Services() {
         <Title text="Our Services" />
         <AnimatedItem index={0} delay={0.05}>
           <p className="text-(--tertiary) lg:text-4xl text-2xl font-[400] mb-10 md:max-w-2xl mx-auto">
-            The All-In-One Growth Engine to Automate, Advertise, and
-            Scale Your Business
+            The All-In-One Growth Engine to Automate, Advertise, and Scale Your
+            Business
           </p>
         </AnimatedItem>
       </div>
@@ -24,7 +27,7 @@ export default function Services() {
               ease-in-out
               hover:-translate-y-2 hover:shadow-xl
               hover:border-gray-400 group"
-            >
+          >
             {/* IMAGE */}
             <Image
               width={200}
@@ -68,9 +71,11 @@ export default function Services() {
             </div>
 
             {/* Button */}
-            <Button variant="outline" className="text-[var(--tertiary)]">
-              Book a Demo
-            </Button>
+            <Link href="https://link.nextaflow.net/widget/booking/XchFTkMnL0ZY5QnwUtWN">
+              <Button variant="outline" className="text-[var(--tertiary)] w-full">
+                Book a Demo
+              </Button>
+            </Link>
           </div>
         ))}
       </div>
