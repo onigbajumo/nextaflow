@@ -33,7 +33,7 @@ export default function Hero() {
           <AnimatedItem index={3} delay={0.25}>
             {/* button */}
             <div className="flex gap-6">
-              <Link href="http://free.nextaflow.net/">
+              <Link href="https://link.nextaflow.net/widget/booking/XchFTkMnL0ZY5QnwUtWN">
                 <Button variant="primary" className="w-full">
                   Get Free Trial
                 </Button>
