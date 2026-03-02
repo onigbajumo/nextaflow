@@ -20,9 +20,8 @@ body {
   background:
     linear-gradient(rgba(15, 27, 25, 0.4), rgba(15, 27, 25, 0.9)),
     url("../public/images/yellow.png");
-
   background-repeat: no-repeat;
   background-size: cover;
   background-position: center;
-  background-attachment: fixed;
+
 }
