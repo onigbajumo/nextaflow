@@ -7,7 +7,7 @@ import Image from "next/image";
 export default function About() {
   return (
     <section className="pt-[6rem]">
-      <div className="max-w-8xl mx-auto md:px-6 px-4 grid lg:grid-cols-2 items-center gap-10">
+      <div className="max-w-7xl mx-auto md:px-6 px-4 grid lg:grid-cols-2 items-center gap-10">
         {/* LEFT CONTENT */}
         <div className="max-w-5xl">
           <div className="">
