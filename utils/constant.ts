@@ -264,3 +264,172 @@ export const features = [
   },
   
 ];
+
+
+// privacy
+export const privacy = [
+  {
+    title: "Information Collection",
+    content: [
+      "Account registration data (name, email, company information)",
+      "Business and customer data you input into our platform",
+      "Usage analytics and platform interaction data",
+      "Communication preferences and contact information",
+      "Payment and billing information",
+    ],
+    type: "list",
+  },
+  {
+    title: "How We Use Your Information",
+    content: [
+      "Process and manage your automation workflows",
+      "Provide customer support and technical assistance",
+      "Send service updates and feature announcements",
+      "Improve platform performance based on usage patterns",
+      "Ensure platform security and prevent fraudulent activity",
+    ],
+    type: "list",
+    description:
+      "We use the information we collect to deliver and improve our Nextaflow automation platform, including CRM functionality, inbox management, automation workflows, calendar booking, and reporting features. Your data helps us:",
+  },
+  {
+    title: "Data Collection and Use",
+    description:
+      "We collect information through your direct interaction with our platform. This includes data you input while using Nextaflow's CRM, automation, booking systems, and reporting features. We also collect technical information about how you use our platform to continuously improve your experience and ensure optimal performance.",
+  },
+  {
+    title: "Data Protection and Security",
+    description:
+      "Your data security is paramount to us. Nextaflow implements industry-leading encryption and security protocols to protect your business information, customer data, and automation workflows.",
+    type: "list",
+    paragraph:
+      "We use SSL/TLS encryption for data transmission, secure database storage, and regular security audits. Your sensitive business information, customer contacts, and automation configurations are protected with enterprise-grade security measures. Access to your data is restricted to authorized personnel only and monitored continuously.",
+  },
+  {
+    title: "Data Retention and Deletion",
+    content: [
+      "Data is encrypted and securely stored on our servers",
+      "Automatic backups are maintained for business continuity",
+      "Access logs are monitored for unauthorized attempts",
+      "Regular security audits ensure compliance with data protection standards",
+    ],
+    type: "list",
+    description:
+      "We retain your data for as long as necessary to provide our services and maintain your account. You have the right to request deletion of your data at any time. Upon request, we will delete your personal information within 30 days, except where we're required to retain it for legal or compliance purposes.",
+  },
+  {
+    title: "Third-Party Integrations",
+    description:
+      "Nextaflow integrates with various third-party services to enhance your automation capabilities. When you connect integrations such as payment processors, email providers, or communication platforms, you authorize us to share necessary data with these partners. We ensure all third-party partners maintain similar data protection standards. You can disconnect any integration at any time through your account settings.",
+  },
+  {
+    title: "Your Privacy Rights",
+    description:
+      "You have the right to access, modify, or request deletion of your personal data. To exercise these rights, contact our privacy team at info@edoubleone.net. We will respond to legitimate requests within 30 days. You can also manage your communication preferences and update your information directly through your Nextaflow account dashboard.",
+  },
+];
+
+
+// security
+ export const security = [
+   {
+     title: "Security Infrastructure",
+     description:
+       "NextaFlow maintains a comprehensive security infrastructure designed to protect your business data, customer information, and automation workflows. Our security framework includes:",
+     list: [
+       "Enterprise-grade SSL/TLS encryption for all data transmission",
+       "Multi-layer security architecture with firewalls and intrusion detection",
+       "Role-based access control (RBAC) for platform administration",
+       "Regular vulnerability assessments and penetration testing",
+       "ISO 27001 compliant security management systems",
+     ],
+   },
+   {
+     title: "Data Encryption and Storage",
+     description:
+       "All data transmitted to and from the Nextaflow platform is encrypted using industry-standard TLS 1.2 or higher. Sensitive information such as customer data, authentication credentials, and automation configurations are encrypted at rest using AES-256 encryption. Our database infrastructure is hosted on secure, monitored servers with redundant backup systems.",
+   },
+   {
+     title: "Access Control and Authentication",
+     description:
+       "NextaFlow implements strong authentication mechanisms including password requirements, two-factor authentication (2FA), and session management. All user access is logged and monitored. Administrative access is restricted to authorized personnel only and requires multi-factor authentication. API keys and tokens are encrypted and regularly rotated.",
+   },
+   {
+     title: "Incident Response and Monitoring",
+     description:
+       "We maintain a 24/7 security monitoring system that detects and responds to potential security threats. Our incident response team follows established protocols to address any security concerns promptly.",
+     paragraph:
+       "In the event of a security incident affecting user data, we will notify affected users within 48 hours. We maintain detailed incident logs and conduct thorough post-incident reviews to prevent future occurrences.",
+   },
+   {
+     title: "Compliance and Certifications",
+     description:
+       "Nextaflow complies with major data protection regulations including GDPR, CCPA, and other applicable privacy laws. Our platform undergoes regular compliance audits and maintains certifications in data security standards. We work with third-party security auditors to ensure continuous compliance.",
+     list: [
+       "Regular security training for all team members",
+       "Mandatory security updates and patch management",
+       "Third-party security assessments and audits",
+       "Disaster recovery and business continuity planning",
+     ],
+   },
+   {
+     title: "Third-Party Security",
+     description:
+       "All third-party integrations connected to Nextaflow are vetted for security compliance. We ensure partners maintain equivalent security standards. Integration authentication is secured through OAuth 2.0 and API key management. Users maintain full control over connected integrations and can revoke access at any time.",
+   },
+   {
+     title: "Reporting Security Vulnerabilities",
+     description:
+       "If you discover a security vulnerability in Nextaflow, please report it responsibly to security@edoubleone.net. We appreciate your help in keeping our platform secure and will acknowledge receipt of your report within 24 hours.",
+   },
+ ];
+
+// terms-of-service
+ export const terms = [
+   {
+     title: "Service Description",
+     content: [
+       'Nextaflow is a comprehensive business automation and customer relationship management (CRM) platform. Our services include CRM functionality, conversation management across multiple channels, marketing automation, calendar booking, funnel creation, mobile applications, and business analytics. We provide these services on an "as-is" basis to help small businesses automate their operations and scale their customer acquisition.',
+     ],
+   },
+   {
+     title: "User Accounts and Responsibilities",
+     content: [
+       "When you create a Nextaflow account, you agree to provide accurate information and maintain the confidentiality of your login credentials. You are responsible for all activities that occur under your account. You must notify us immediately of any unauthorized access. Users must comply with all applicable laws and regulations when using our platform, particularly regarding customer communication and data handling.",
+     ],
+   },
+   {
+     title: "Acceptable Use Policy",
+     content: [
+       "Users agree not to use Nextaflow for illegal purposes, spam, harassment, or violation of others' rights. You may not attempt to gain unauthorized access to the platform or circumvent security measures. Prohibited activities include phishing, malware distribution, and automated scraping. Violation of these terms may result in account suspension or termination.",
+     ],
+   },
+   {
+     title: "Intellectual Property Rights",
+     content: [
+       "Nextaflow and all its contents, features, and functionality are owned by Edoubleone and protected by copyright, trademark, and other intellectual property laws. Your use of our platform does not grant you ownership of any intellectual property rights in Nextaflow or its content. You retain all rights to customer data and content you create within the platform.",
+     ],
+   },
+   {
+     title: "Limitation of Liability",
+     content: [
+       "To the fullest extent permitted by law, Nextaflow and Edoubleone shall not be liable for any indirect, incidental, special, consequential, or punitive damages. Our total liability is limited to the amount you paid for our services in the past 12 months. Some jurisdictions do not allow limitation of liability, so this may not apply to you.",
+       "We strive for 99.5% platform uptime but do not guarantee uninterrupted service",
+       "We are not liable for data loss caused by user error or third-party integrations",
+       "Users accept responsibility for compliance with applicable laws",
+       "We reserve the right to modify or discontinue services with notice",
+     ],
+   },
+   {
+     title: "Payment Terms and Cancellation",
+     content: [
+       "Subscription fees are billed according to your selected plan. Cancellation can be made anytime through your account settings. Upon cancellation, you retain access until the end of your billing period. Data retention after cancellation follows our Privacy Policy. We do not provide refunds for partial months unless cancellation is due to service failure on our part.",
+     ],
+   },
+   {
+     title: "Modifications to Terms",
+     content: [
+       "Nextaflow reserves the right to modify these terms at any time. We will provide notice of significant changes via email or platform announcement. Your continued use of Nextaflow after modifications constitutes acceptance of updated terms. For questions about these terms, contact us at info@edoubleone.net.",
+     ],
+   },
+ ];
