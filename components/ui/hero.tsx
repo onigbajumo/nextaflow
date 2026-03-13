@@ -8,7 +8,7 @@ import Link from "next/link";
 export default function Hero() {
   return (
     <section className="text-white pt-10">
-      <div className="md:px-6 lg:px-20 px-4 pt-24 grid lg:grid-cols-2">
+      <div className="md:px-6 xl:px-20 px-4 pt-24 grid lg:grid-cols-2">
         {/* LEFT CONTENT */}
         <div>
           <AnimatedItem index={0} delay={0.05}>
