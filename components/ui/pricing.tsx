@@ -1,11 +1,16 @@
+"use client";
+
 import { IoCheckmarkCircle } from "react-icons/io5";
 import { plans } from "@/utils/constant";
 import { AnimatedItem } from "../animatedItem";
 import Button from "../button";
 import Title from "../title";
+import { useIsNigeria } from "@/hooks/useIsNigeria";
 
 
 export default function Pricing() {
+  const { isNigeria } = useIsNigeria();
+
   return (
     <section className="lg:py-24">
       <div className="text-center">
@@ -38,7 +43,7 @@ export default function Pricing() {
 
               <div className="mb-8">
                 <span className="text-5xl font-[500] text-(--primary) tracking-tighter">
-                  {plan.price}
+                  {isNigeria ? plan.priceNGN : plan.price}
                 </span>
                 <span className="text-gray-300 font-[200] text-lg ml-2">
                   / month

@@ -1,7 +1,12 @@
+"use client";
+
 import { features } from "@/utils/constant";
 import { IoCheckmarkCircle } from "react-icons/io5";
+import { useIsNigeria } from "@/hooks/useIsNigeria";
 
 export default function ValueComparison() {
+  const { isNigeria } = useIsNigeria();
+
   return (
     <section className="md:py-20 py-16">
       <div className="max-w-7xl mx-auto text-center md:px-6 px-4">
@@ -14,8 +19,8 @@ export default function ValueComparison() {
         </h2>
 
         <p className="text-gray-400 md:text-lg mb-14 font-light">
-          Nextaflow replaces all these expensive platforms, saving you over
-          $1,500 every single month.
+          Nextaflow replaces all these expensive platforms, saving you over{" "}
+          {isNigeria ? "₦2,000,000" : "$1,500"} every single month.
         </p>
 
         <div className="text-left overflow-x-auto rounded-xl border border-white/10">
@@ -68,14 +73,14 @@ export default function ValueComparison() {
                           : "text-[#6366f1] md:text-sm text-[12px] font-semibold"
                       }`}
                     >
-                      {item.price}
+                      {isNigeria ? item.priceNGN : item.price}
                     </td>
 
                     {/* Nextaflow Column */}
                     <td className="py-4 px-4">
                       {isLast ? (
                         <span className="text-[var(--primary)] md:text-lg text-md font-bold">
-                          $97/mo
+                          {isNigeria ? "₦50,000/mo" : "$97/mo"}
                         </span>
                       ) : (
                         <IoCheckmarkCircle
@@ -93,8 +98,10 @@ export default function ValueComparison() {
       </div>
 
       <h2 className="text-[var(--tertiary)] text-center mt-10 font-[400] text-md md:text-xl px-4 md:px-0">
-        <span className="text-[#6366f1]">Save Over $1,500 Monthly</span> with
-        the Nextaflow All-In-One System!
+        <span className="text-[#6366f1]">
+          Save Over {isNigeria ? "₦2,000,000" : "$1,500"} Monthly
+        </span>{" "}
+        with the Nextaflow All-In-One System!
       </h2>
 
       <hr className="border-t border-white/10 my-12 max-w-5xl mx-auto" />
