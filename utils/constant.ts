@@ -135,6 +135,7 @@ export const plans = [
     name: "STARTER",
     subtitle: "Best for new and small businesses",
     price: "$97",
+    priceNGN: "₦50,000",
     features: [
       "Lead capture forms",
       "One inbox for messages",
@@ -150,6 +151,7 @@ export const plans = [
     name: "GROWTH",
     subtitle: "Best for growing businesses",
     price: "$197",
+    priceNGN: "₦100,000",
     features: [
       "Advanced automation",
       "Follow-up sequences",
@@ -165,6 +167,7 @@ export const plans = [
     name: "PRO",
     subtitle: "Best for serious growth and teams",
     price: "$297",
+    priceNGN: "₦150,000",
     features: [
       "AI-powered replies",
       "Multi-channel messaging",
@@ -201,68 +204,80 @@ export const features = [
     name: "CRM & Pipeline Management",
     replaces: "HubSpot / Pipedrive",
     price: "$99/mo",
+    priceNGN: "₦128,700/mo",
   },
   {
     name: "Unlimited Sales Funnels",
     replaces: "ClickFunnels / Leadpages",
     price: "$297/mo",
+    priceNGN: "₦386,100/mo",
   },
   {
     name: "Website Builder",
     replaces: "WordPress / Wix",
     price: "$29/mo",
+    priceNGN: "₦37,700/mo",
   },
   {
     name: "Surveys & Forms",
     replaces: "Typeform/Jotform",
     price: "$49/mo",
+    priceNGN: "₦63,700/mo",
   },
   {
     name: "Email Marketing",
     replaces: "Mailchimp / ActiveCampaign",
     price: "$99/mo",
+    priceNGN: "₦128,700/mo",
   },
   {
     name: "2-Way SMS Marketing",
     replaces: "Twilio / Podium",
     price: "$99/mo",
+    priceNGN: "₦128,700/mo",
   },
   {
     name: "Booking & Appointments",
     replaces: "Calendly / Acuity",
     price: "$29/mo",
+    priceNGN: "₦37,700/mo",
   },
   {
     name: "Workflow Automations",
     replaces: "Zapier / Make",
     price: "$169/mo",
+    priceNGN: "₦219,700/mo",
   },
   {
     name: "Courses / Products",
     replaces: "Kajabi / Teachable",
     price: "$99/mo",
+    priceNGN: "₦128,700/mo",
   },
   {
     name: "Call Tracking",
     replaces: "CallRail",
     price: "$49/mo",
+    priceNGN: "₦63,700/mo",
   },
   {
     name: "Reputation Management",
     replaces: "BirdEye / Podium",
     price: "$159/mo",
+    priceNGN: "₦206,700/mo",
   },
   {
     name: "Gray-Labeled Mobile App",
     replaces: "Custom Dev",
     price: "$200+/mo",
+    priceNGN: "₦260,000+/mo",
   },
   {
     name: "OVERALL PRICE",
     replaces: "",
     price: "$1,612/mo",
+    priceNGN: "₦2,095,600/mo",
   },
-  
 ];
 
 
