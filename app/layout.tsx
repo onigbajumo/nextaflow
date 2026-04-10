@@ -2,13 +2,13 @@ import type { Metadata } from "next";
 import { PT_Sans, Inter } from "next/font/google";
 import { ToastContainer } from "react-toastify";
 import QueryProvider from "./queryProvider";
+// @ts-ignore
 import "react-toastify/dist/ReactToastify.css";
+// @ts-ignore
 import "./globals.css";
 import Navbar from "@/components/ui/navbar";
 import Footer from "@/components/ui/footer";
 import Preloader from "@/components/preloader";
-
-
 
 const inter = Inter({
   variable: "--inter ",
@@ -16,15 +16,10 @@ const inter = Inter({
   weight: ["200", "300", "500", "600", "700", "800", "900"],
 });
 
-const PTSans = PT_Sans ({
-  variable: "--font-pt-Sans",
-  subsets: ["latin"],
-  weight: ["400","700"]
-});
-
 export const metadata: Metadata = {
   title: "NextaFlow",
-  description:  "NextaFlow is an all-in-one CRM and automation platform designed to help businesses grow ",
+  description:
+    "NextaFlow is an all-in-one CRM and automation platform designed to help businesses grow ",
 };
 
 export default function RootLayout({
@@ -41,11 +36,11 @@ export default function RootLayout({
       ></script>
       <body className={`${inter.variable} antialiased`}>
         <Preloader duration={2000}>
-          <QueryProvider>
+          {/* <QueryProvider> */}
             <Navbar />
             {children}
             <Footer />
-            <ToastContainer
+            {/* <ToastContainer
               limit={1}
               position="top-right"
               autoClose={3000}
@@ -55,8 +50,8 @@ export default function RootLayout({
               pauseOnFocusLoss
               draggable
               pauseOnHover
-            />
-          </QueryProvider>
+            /> */}
+          {/* </QueryProvider> */}
         </Preloader>
       </body>
     </html>
