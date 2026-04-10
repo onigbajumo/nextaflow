@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { PT_Sans, Inter } from "next/font/google";
+import { Inter } from "next/font/google";
 import { ToastContainer } from "react-toastify";
 import QueryProvider from "./queryProvider";
 // @ts-ignore
@@ -9,6 +9,7 @@ import "./globals.css";
 import Navbar from "@/components/ui/navbar";
 import Footer from "@/components/ui/footer";
 import Preloader from "@/components/preloader";
+import Script from "next/script";
 
 const inter = Inter({
   variable: "--inter ",
@@ -29,18 +30,18 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <script
+      <Script
         src="https://widgets.leadconnectorhq.com/loader.js"
         data-resources-url="https://widgets.leadconnectorhq.com/chat-widget/loader.js"
         data-widget-id="699861eb6e60097dd7229cfd"
-      ></script>
+      />
       <body className={`${inter.variable} antialiased`}>
         <Preloader duration={2000}>
-          {/* <QueryProvider> */}
+          <QueryProvider>
             <Navbar />
             {children}
             <Footer />
-            {/* <ToastContainer
+            <ToastContainer
               limit={1}
               position="top-right"
               autoClose={3000}
@@ -50,8 +51,8 @@ export default function RootLayout({
               pauseOnFocusLoss
               draggable
               pauseOnHover
-            /> */}
-          {/* </QueryProvider> */}
+            />
+          </QueryProvider>
         </Preloader>
       </body>
     </html>
