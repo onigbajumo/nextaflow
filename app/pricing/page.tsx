@@ -71,7 +71,7 @@ export default function Pricing() {
 
             {/* Button */}
             <Button variant="outline" className="text-[var(--tertiary)]">
-              Choose Growth Plan
+              {plan.button}
             </Button>
           </div>
         ))}

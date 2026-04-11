@@ -27,7 +27,7 @@ export default function Pricing() {
           </p>
         </AnimatedItem>
       </div>
-      <div className="max-w-7xl mt-20 mx-auto grid lg:grid-cols-3 md:grid-cols-2 gap-4 md:px-6 px-4">
+      <div className="max-w-6xl mt-20 mx-auto grid lg:grid-cols-3 md:grid-cols-2 gap-4 md:px-6 px-4">
         {plans.map((plan, index) => (
           <div
             key={index}
@@ -70,7 +70,7 @@ export default function Pricing() {
 
             {/* Button */}
             <Button variant="outline" className="text-[var(--tertiary)]">
-              Choose Growth Plan
+              {plan.button}
             </Button>
           </div>
         ))}

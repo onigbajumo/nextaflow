@@ -145,7 +145,7 @@ export const plans = [
       "Email & chat support",
     ],
     note: "Perfect if you are just getting started.",
-    button: "Start With Starter",
+    button: "Choose Starter Plan",
   },
   {
     name: "GROWTH",
@@ -176,7 +176,7 @@ export const plans = [
       "Custom setup support",
     ],
     note: "Built for businesses ready to scale.",
-    button: "Go Pro With Nexaflow",
+    button: "Choose Pro Plan",
   },
 ];
 

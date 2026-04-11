@@ -9,6 +9,7 @@ import Button from "../components/button";
 import Label from "../components/label";
 import Input from "../components/input";
 import PhoneInput from "react-phone-input-2";
+//@ts-ignore
 import "react-phone-input-2/lib/style.css";
 
 interface FormData {
