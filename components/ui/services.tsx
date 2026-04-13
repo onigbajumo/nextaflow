@@ -18,7 +18,7 @@ export default function Services() {
           </p>
         </AnimatedItem>
       </div>
-      <div className="max-w-7xl mx-auto md:px-6 px-4 grid lg:grid-cols-3 md:grid-cols-2 gap-6">
+      <div className="max-w-7xl mx-auto md:px-6 xl:px-12 px-4 grid lg:grid-cols-3 md:grid-cols-2 gap-6">
         {services.map((service, index) => (
           <div
             key={index}
@@ -72,7 +72,10 @@ export default function Services() {
 
             {/* Button */}
             <Link href="https://link.nextaflow.net/widget/booking/XchFTkMnL0ZY5QnwUtWN">
-              <Button variant="outline" className="text-[var(--tertiary)] w-full">
+              <Button
+                variant="outline"
+                className="text-[var(--tertiary)] w-full"
+              >
                 Book a Demo
               </Button>
             </Link>

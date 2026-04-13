@@ -11,7 +11,7 @@ export default function Industry() {
         <div className="absolute top-1/2 left-1/3 h-[700px] w-[700px] -translate-x-1/2 -translate-y-1/2 rounded-full bg-white/60 blur-[140px]" />
       </div>
 
-      <div className="max-w-7xl mx-auto md:px-6 px-4 grid lg:grid-cols-2 gap-16">
+      <div className="max-w-7xl mx-auto md:px-6 xl:px-12 px-4 grid lg:grid-cols-2 gap-16">
         {/* LEFT IMAGE */}
         <div className="relative">
           <div className="overflow-hidden rounded-3xl shadow-xl">
