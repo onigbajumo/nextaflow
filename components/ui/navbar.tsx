@@ -20,7 +20,7 @@ export default function Navbar() {
           fixed top-0 inset-x-0 z-30
           bg-[#0f1b19]
           flex items-center justify-between
-          px-4 md:px-6 xl:px-20
+          px-4 md:px-6 xl:px-12
           h-20
           transition-all duration-500
           

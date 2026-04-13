@@ -12,7 +12,7 @@ export default function Contact() {
         <Title text="Contact Us" />
       </div>
 
-      <div className="grid md:grid-cols-2 gap-8 items-start md:mx-6 mx-4">
+      <div className="grid md:grid-cols-2 gap-8 items-start md:mx-6 xl:mx-12 mx-4">
         {/* LEFT - CONTACT FORM */}
         <div className="bg-white/3 rounded-2xl lg:p-10 p-4">
           <h2 className="text-2xl font-[500] mb-8 text-(--primary)">

@@ -4,7 +4,7 @@ export default function SecurityPolicy() {
  
   return (
     <section className="pt-16">
-      <div className="md:px-6 px-4">
+      <div className="md:px-6 xl:px-12 px-4">
         <h1 className="text-3xl font-semibold text-(--primary) pt-14 pb-6">
           Security Policy
         </h1>

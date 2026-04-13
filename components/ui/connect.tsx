@@ -4,7 +4,7 @@ import Link from "next/link";
 
 export default function Connect() {
   return (
-    <main className="min-h-screen flex items-center justify-center md:px-6 px-4 pt-24">
+    <main className="min-h-screen flex items-center justify-center md:px-6 xl:px-12 px-4 pt-24">
       <div className="max-w-7xl w-full rounded-xl shadow-2xl md:p-12 p-4 grid md:grid-cols-2 gap-14 items-center border-[2px] border-white/3">
         {/* Left Side */}
         <div>

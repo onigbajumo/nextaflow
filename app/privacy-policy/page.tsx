@@ -4,7 +4,7 @@ export default function PrivacyPolicy() {
   
   return (
     <section className="pt-16">
-      <div className="rounded-2xl md:px-6 px-4 pt-14">
+      <div className="rounded-2xl md:px-6 xl:px-12 px-4 pt-14">
         <h1 className="md:text-3xl text-xl font-[500] text-(--primary) my-4">
           Privacy Policy
         </h1>
