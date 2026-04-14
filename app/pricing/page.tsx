@@ -27,8 +27,12 @@ export default function Pricing() {
           </p>
         </AnimatedItem>
       </div>
+<<<<<<< HEAD
 
       <div className="max-w-7xl mt-20 mx-auto grid lg:grid-cols-3 md:grid-cols-2 gap-4 md:px-6 px-4">
+=======
+      <div className="max-w-6xl mt-20 mx-auto grid lg:grid-cols-3 md:grid-cols-2 gap-4 md:px-6 px-4">
+>>>>>>> 5c2c0d2d2c1e0bb225c0bfea8a71f41cfecba916
         {plans.map((plan, index) => (
           <div
             key={index}
@@ -63,6 +67,7 @@ export default function Pricing() {
               </p>
             </div>
 
+<<<<<<< HEAD
             <Button
               variant="outline"
               className="text-[var(--tertiary)]"
@@ -70,6 +75,11 @@ export default function Pricing() {
               disabled={isNigeria}
             >
               {isNigeria ? "Coming Soon" : plan.button}
+=======
+            {/* Button */}
+            <Button variant="outline" className="text-[var(--tertiary)]">
+              {plan.button}
+>>>>>>> 5c2c0d2d2c1e0bb225c0bfea8a71f41cfecba916
             </Button>
           </div>
         ))}

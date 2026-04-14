@@ -5,7 +5,7 @@ export default function TermsOfService() {
 
   return (
     <section className="pt-16">
-      <div className="md:px-6 px-4">
+      <div className="md:px-6 xl:px-12 px-4">
         <h1 className="md:text-3xl font-[500] text-xl text-(--primary) pt-14 pb-6">
           Terms of Service
         </h1>

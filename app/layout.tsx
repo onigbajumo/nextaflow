@@ -1,14 +1,15 @@
 import type { Metadata } from "next";
-import { PT_Sans, Inter } from "next/font/google";
+import { Inter } from "next/font/google";
 import { ToastContainer } from "react-toastify";
 import QueryProvider from "./queryProvider";
+// @ts-ignore
 import "react-toastify/dist/ReactToastify.css";
+// @ts-ignore
 import "./globals.css";
 import Navbar from "@/components/ui/navbar";
 import Footer from "@/components/ui/footer";
 import Preloader from "@/components/preloader";
-
-
+import Script from "next/script";
 
 const inter = Inter({
   variable: "--inter ",
@@ -16,15 +17,10 @@ const inter = Inter({
   weight: ["200", "300", "500", "600", "700", "800", "900"],
 });
 
-const PTSans = PT_Sans ({
-  variable: "--font-pt-Sans",
-  subsets: ["latin"],
-  weight: ["400","700"]
-});
-
 export const metadata: Metadata = {
   title: "NextaFlow",
-  description:  "NextaFlow is an all-in-one CRM and automation platform designed to help businesses grow ",
+  description:
+    "NextaFlow is an all-in-one CRM and automation platform designed to help businesses grow ",
 };
 
 export default function RootLayout({
@@ -34,11 +30,11 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <script
+      <Script
         src="https://widgets.leadconnectorhq.com/loader.js"
         data-resources-url="https://widgets.leadconnectorhq.com/chat-widget/loader.js"
         data-widget-id="699861eb6e60097dd7229cfd"
-      ></script>
+      />
       <body className={`${inter.variable} antialiased`}>
         <Preloader duration={2000}>
           <QueryProvider>

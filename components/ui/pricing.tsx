@@ -65,10 +65,9 @@ export default function Pricing() {
             <Button
               variant="outline"
               className="text-[var(--tertiary)]"
-              onClick={() => !isNigeria && window.open(plan.paymentLink, "_blank")}
-              disabled={isNigeria}
+              onClick={() => window.open(plan.paymentLink, "_blank")}
             >
-              {isNigeria ? "Coming Soon" : plan.button}
+              {plan.button}
             </Button>
           </div>
         ))}

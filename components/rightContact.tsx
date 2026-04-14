@@ -69,14 +69,14 @@ export default function RightContact() {
             </span>
             <div className="flex items-center gap-4 text-2xl">
               {/* Twitter */}
-              <a
+              {/* <a
                 href="https://x.com/edoubleoneinc?t=lrNy6KIiT9EGCUUO2fVenw&s=09"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="bg-[#6366f1] text-white h-8 w-8 flex items-center justify-center rounded-full border border-transparent transition-all duration-300 hover:bg-[#6366f1] hover:text-white hover:scale-110 cursor-pointer"
               >
                 <FaTwitter size={16} />
-              </a>
+              </a> */}
               {/* Instagram */}
               <a
                 href="https://www.instagram.com/edoubleone_nextaflow?igsh=MXRlZGoyMHp1ZW0yMQ%3D%3D&utm_source=qr"

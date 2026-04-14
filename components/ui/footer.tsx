@@ -1,5 +1,5 @@
 "use client";
-import { FaTwitter, FaInstagram, FaLinkedin } from "react-icons/fa";
+import { FaInstagram, FaLinkedin } from "react-icons/fa";
 import { MdLocationOn, MdEmail, MdPhone } from "react-icons/md";
 import { AnimatedItem } from "../animatedItem";
 import Button from "../button";
@@ -13,7 +13,7 @@ export default function Footer() {
     <>
       <hr className="border-t border-white/7 my-12" />
       <footer className="bg-white/2 pt-6 text-gray-300 h-full mt-[7rem]">
-        <div className="md:px-6 px-4 pt-16">
+        <div className="md:px-6 xl:px-12 px-4 pt-16">
           {/* Top Section */}
           <div className="grid md:grid-cols-3 grid-cols-1 md:gap-12 border-b border-white/7 pb-14">
             <AnimatedItem index={0} delay={0.05}>
@@ -73,14 +73,14 @@ export default function Footer() {
                   </h2>
                   <div className="flex justify-center gap-4">
                     {/* Twitter */}
-                    <a
+                    {/* <a
                       href="https://x.com/edoubleoneinc?t=lrNy6KIiT9EGCUUO2fVenw&s=09"
                       target="_blank"
                       rel="noopener noreferrer"
                       className="bg-black text-white h-8 w-8 flex items-center justify-center rounded-full border border-transparent transition-all duration-300 hover:bg-black hover:text-white hover:scale-110 cursor-pointer"
                     >
                       <FaTwitter size={16} />
-                    </a>
+                    </a> */}
 
                     {/* Instagram */}
                     <a
@@ -118,7 +118,7 @@ export default function Footer() {
               <p className="text-sm font-[300] text-[var(--tertiary)]">
                 Powered by:&nbsp;
                 <a
-                  href="https://nextaflow.net/"
+                  href="http://edoubleone.net/"
                   target="_blank"
                   rel="noopener noreferrer"
                 >

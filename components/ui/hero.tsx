@@ -8,7 +8,7 @@ import Link from "next/link";
 export default function Hero() {
   return (
     <section className="text-white pt-10">
-      <div className="md:px-6 lg:px-20 px-4 pt-24 grid lg:grid-cols-2">
+      <div className="md:px-6 xl:px-12 px-4 pt-24 grid lg:grid-cols-2 grid-cols-1">
         {/* LEFT CONTENT */}
         <div>
           <AnimatedItem index={0} delay={0.05}>
@@ -32,15 +32,15 @@ export default function Hero() {
           </AnimatedItem>
           <AnimatedItem index={3} delay={0.25}>
             {/* button */}
-            <div className="flex gap-6">
+            <div className="flex md:flex-row flex-col gap-6">
               <Link href="https://link.nextaflow.net/widget/booking/XchFTkMnL0ZY5QnwUtWN">
-                <Button variant="primary" className="w-full">
+                <Button variant="primary" className="w-[200px]">
                   Get Free Trial
                 </Button>
               </Link>
 
               <Link href="/services">
-                <Button variant="outline" className="w-full">
+                <Button variant="outline" className="w-[200px]">
                   Explore Solutions
                 </Button>
               </Link>
@@ -60,7 +60,7 @@ export default function Hero() {
 
         <div className="">
           {/* RIGHT IMAGE */}
-          <div className="relative w-full min-h-[400px] lg:min-h-full md:my-10 lg:0">
+          <div className="relative w-full min-h-[400px] lg:min-h-full md:my-10 lg:my-0">
             <AnimatedItem index={5} delay={0.45}>
               <Image
                 src="/images/sales2.png"
