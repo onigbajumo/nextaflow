@@ -8,7 +8,6 @@ import Cta from "@/components/ui/cta";
 import { AnimatedItem } from "@/components/animatedItem";
 import { useIsNigeria } from "@/hooks/useIsNigeria";
 
-
 export default function Pricing() {
   const { isNigeria } = useIsNigeria();
 
@@ -28,20 +27,18 @@ export default function Pricing() {
           </p>
         </AnimatedItem>
       </div>
+
       <div className="max-w-7xl mt-20 mx-auto grid lg:grid-cols-3 md:grid-cols-2 gap-4 md:px-6 px-4">
         {plans.map((plan, index) => (
           <div
             key={index}
             className="bg-white/3 rounded-2xl p-10 flex flex-col justify-between border border-[#6366f1]"
           >
-            {/* Top Content */}
             <div>
               <h3 className="text-xl text-(--tertiary) font-[400] tracking-wide mb-2">
                 {plan.name}
               </h3>
-
               <p className="text-gray-300 mb-6 font-[300]">{plan.subtitle}</p>
-
               <div className="mb-8">
                 <span className="text-5xl font-[500] text-(--primary) tracking-tighter">
                   {isNigeria ? plan.priceNGN : plan.price}
@@ -50,9 +47,7 @@ export default function Pricing() {
                   / month
                 </span>
               </div>
-
               <h4 className="font-[400] text-white mb-4">What you get:</h4>
-
               <ul className="space-y-2 mb-8">
                 {plan.features.map((feature, i) => (
                   <li key={i} className="flex items-center gap-3">
@@ -63,19 +58,23 @@ export default function Pricing() {
                   </li>
                 ))}
               </ul>
-
               <p className="text-gray-300 font-[300] text-[12px] italic mb-6">
                 {plan.note}
               </p>
             </div>
 
-            {/* Button */}
-            <Button variant="outline" className="text-[var(--tertiary)]">
-              Choose Growth Plan
+            <Button
+              variant="outline"
+              className="text-[var(--tertiary)]"
+              onClick={() => !isNigeria && window.open(plan.paymentLink, "_blank")}
+              disabled={isNigeria}
+            >
+              {isNigeria ? "Coming Soon" : plan.button}
             </Button>
           </div>
         ))}
       </div>
+
       <hr className="border-t border-white/7 my-12" />
       <Cta />
     </section>
