@@ -65,7 +65,7 @@ export default function Pricing() {
             <Button
               variant="outline"
               className="text-[var(--tertiary)]"
-              onClick={() => window.open(plan.paymentLink, "_blank")}
+              onClick={() => window.open(isNigeria ? plan.paymentLinkNGN : plan.paymentLink, "_blank")}
             >
               {plan.button}
             </Button>

@@ -136,7 +136,8 @@ export const plans = [
     subtitle: "Best for new and small businesses",
     price: "$97",
     priceNGN: "₦50,000",
-    paymentLink: "https://link.nextaflow.net/payment-link/69ddfda8557558e89e51f8a4",
+    paymentLink: "https://link.nextaflow.net/payment-link/69d7997d80425dc02fbc690f",
+    paymentLinkNGN: "https://link.nextaflow.net/payment-link/69ddfda8557558e89e51f8a4",
     features: [
       "Lead capture forms",
       "One inbox for messages",
@@ -153,7 +154,8 @@ export const plans = [
     subtitle: "Best for growing businesses",
     price: "$197",
     priceNGN: "₦100,000",
-    paymentLink: "https://link.nextaflow.net/payment-link/69ddfe11557558e89e51f8b4",
+    paymentLink: "https://link.nextaflow.net/payment-link/69d79c2480425dc02fbc6917",
+    paymentLinkNGN: "https://link.nextaflow.net/payment-link/69ddfe11557558e89e51f8b4",
     features: [
       "Advanced automation",
       "Follow-up sequences",
@@ -170,7 +172,8 @@ export const plans = [
     subtitle: "Best for serious growth and teams",
     price: "$297",
     priceNGN: "₦150,000",
-    paymentLink: "https://link.nextaflow.net/payment-link/69ddfe8380425dc02fbc7d11",
+    paymentLink: "https://link.nextaflow.net/payment-link/69d79bc53116870aaad22d74",
+    paymentLinkNGN: "https://link.nextaflow.net/payment-link/69ddfe8380425dc02fbc7d11",
     features: [
       "AI-powered replies",
       "Multi-channel messaging",
