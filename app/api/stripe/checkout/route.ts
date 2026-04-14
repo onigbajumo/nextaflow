@@ -1,8 +1,6 @@
 import { NextRequest, NextResponse } from "next/server";
 import Stripe from "stripe";
 
-const stripe = new Stripe(process.env.STRIPE_SECRET_KEY!);
-
 const PLAN_PRICES: Record<string, number> = {
   STARTER: 9700,
   GROWTH: 19700,
@@ -11,6 +9,7 @@ const PLAN_PRICES: Record<string, number> = {
 
 export async function POST(req: NextRequest) {
   try {
+    const stripe = new Stripe(process.env.STRIPE_SECRET_KEY!);
     const { planName, customerName, customerEmail, customerPhone, customerAddress } =
       await req.json();
 
