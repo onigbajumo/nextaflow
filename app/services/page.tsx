@@ -54,19 +54,9 @@ export default function Services() {
                 {service.description}
               </p>
 
-              {/* Items (only render if they exist) */}
-              {service.items && (
-                <ul className="list-disc list-inside text-gray-300 font-[200] space-y-2 mb-4">
-                  {service.items.map((item, i) => (
-                    <li key={i}>{item}</li>
-                  ))}
-                </ul>
-              )}
-
-              {/* Paragraph AFTER items */}
-              {service.paragraph && (
-                <p className="text-gray-300 mb-6 font-[200]">
-                  {service.paragraph}
+              {service.outcome && (
+                <p className="text-[var(--primary)] font-bold text-sm mt-4">
+                  ✓ {service.outcome}
                 </p>
               )}
             </div>

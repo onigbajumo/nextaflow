@@ -7,7 +7,7 @@ import "react-toastify/dist/ReactToastify.css";
 // @ts-ignore
 import "./globals.css";
 import Navbar from "@/components/ui/navbar";
-import Footer from "@/components/ui/footer";
+import ConditionalFooter from "@/components/ui/ConditionalFooter";
 import Preloader from "@/components/preloader";
 import Script from "next/script";
 
@@ -40,7 +40,7 @@ export default function RootLayout({
           <QueryProvider>
             <Navbar />
             {children}
-            <Footer />
+            <ConditionalFooter />
             <ToastContainer
               limit={1}
               position="top-right"

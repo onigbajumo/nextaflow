@@ -48,75 +48,63 @@ export const about = [
 ];
 
 // services
+// services (Features)
 export const services = [
   {
     title: "CRM & PIPELINE",
-    subtitle: "Know Who Your Customers Are and What They Need",
-    description:
-      "Nexaflow keeps all your customer details in one place. You can see:",
-    items: [
-      "New leads",
-      "Ongoing conversations",
-      "Booked clients",
-      "Follow-ups",
-    ],
-    paragraph: "Nothing gets lost. Nothing is forgotten.",
-    image: "/images/services7.png",
+    subtitle: "Know exactly where every pound is in your business, at all times",
+    description: "Your full sales pipeline lives in one dashboard. See every new lead, every conversation in progress, every booked client, and every stalled deal. Nextaflow shows you exactly where money is hiding so you can move it forward.",
+    outcome: "Convert more leads. Lose fewer deals.",
+    image: "/images/material/CRMSales Pipeline UI.jpeg",
   },
   {
-    title: "CONVERSATIONS (INBOX)",
-    subtitle: "One Inbox for All Your Messages",
-    description:
-      "Nexaflow brings your messages together. Email, SMS, WhatsApp, Instagram, and Facebook all in one inbox.",
-    paragraph: "Reply faster. Look professional. Never miss a lead again.",
-    image: "/images/services3.png",
+    title: "MARKETING AUTOMATION",
+    subtitle: "Your sales team. Working 24 hours a day. Without salaries.",
+    description: "Nexaflow's automation workflows respond to every lead behaviour automatically. Someone clicks your link → they get a message. Every touchpoint is handled without you lifting a finger.",
+    outcome: "Never lose a lead to silence again.",
+    image: "/images/material/workflow UI.jpeg",
   },
   {
-    title: "AUTOMATION",
-    subtitle: "Let Nexaflow Work for You",
-    description:
-      "Nexaflow sends messages automatically at the right time. It can:",
-    items: [
-      "Welcome new leads",
-      "Follow up when people don’t reply",
-      "Send reminders",
-      "Answer simple questions",
-    ],
-    paragraph: "Your business keeps running even when you’re busy.",
-    image: "/images/services8.png",
-  },
-  {
-    title: "CALENDAR & BOOKING",
-    subtitle: "Let Customers Book for Themselves",
-    description:
-      "Nexaflow makes booking easy. Customers choose a time, and Nexaflow sends reminders automatically.",
-    paragraph: "You stay in control. Fewer no-shows. Less back and forth.",
-    image: "/images/services4.png",
-  },
-  {
-    title: "FUNNELS, FORMS & PAGES",
-    subtitle: "Turn Visitors Into Customers",
-    description:
-      "Nexaflow helps you guide people step by step — from interest to message to booking.",
-    paragraph: "Simple pages. Clear forms. Better results.",
-    image: "/images/services9.png",
-  },
-  {
-    title: "MOBILE APP",
-    subtitle: "Run Your Business From Anywhere",
-    description: "Nexaflow works on your phone.",
-    items: ["Check messages", "See bookings", "Track leads"],
-    paragraph: "Your business stays with you wherever you go.",
+    title: "EMAIL MARKETING",
+    subtitle: "Emails that actually get opened, read, and acted on",
+    description: "Most business emails shout. Nextaflow emails feel like personal letters — timed to the exact moment a customer is most likely to buy. Turn your email list into a predictable revenue stream.",
+    outcome: "Emails that sell.",
     image: "/images/services11.png",
   },
   {
-    title: "REPORTING & TRACKING",
-    subtitle: "See What’s Working",
-    description:
-      "Nexaflow shows you what’s happening in your business. You can see:",
-    items: ["New leads", "Messages sent", "Appointments booked"],
-    paragraph: "No guessing. Just clarity.",
-    image: "/images/services6.png",
+    title: "SOCIAL MEDIA PLANNER",
+    subtitle: "Post once. Stay visible everywhere. Build trust while you sleep.",
+    description: "Consistent online presence is how customers decide whether to trust you. Create your posts once and schedule them across Instagram, Facebook, and LinkedIn simultaneously.",
+    outcome: "More visibility. More inbound leads.",
+    image: "/images/services3.png",
+  },
+  {
+    title: "CONVERSATIONS INBOX",
+    subtitle: "Every message, one inbox. Reply faster. Win more clients.",
+    description: "Leads contact you through email, SMS, WhatsApp, Instagram DMs, and Facebook Messages. Nextaflow pulls every conversation into a single inbox so you never miss a message.",
+    outcome: "Speed of response = speed of revenue.",
+    image: "/images/material/Conversations Inbox UI.jpeg",
+  },
+  {
+    title: "CALENDAR & BOOKING",
+    subtitle: "Fill your calendar automatically. Reduce no-shows by up to 80%.",
+    description: "Let customers self-book directly into your calendar. Nextaflow automatically sends confirmation messages, 24-hour reminders, and day-of nudges. Fewer no-shows. A fuller diary.",
+    outcome: "More appointments. Less admin.",
+    image: "/images/material/CalendarBooking UI.jpeg",
+  },
+  {
+    title: "FUNNELS & LANDING PAGES",
+    subtitle: "Turn website visitors into paying customers on autopilot",
+    description: "Build high-converting landing pages and lead capture forms without writing a single line of code. Stop letting paid traffic leave without converting.",
+    outcome: "Higher conversion rates.",
+    image: "/images/material/Funnel Builder UI.jpeg",
+  },
+  {
+    title: "SMS & WHATSAPP",
+    subtitle: "Reach customers where they actually read — instantly",
+    description: "SMS has a 98% open rate. Nextaflow sends instant follow-ups, missed-call text-backs, appointment reminders, and payment nudges across both channels automatically.",
+    outcome: "Faster lead-to-client path.",
+    image: "/images/services8.png",
   },
 ];
 
@@ -130,76 +118,79 @@ export const navLinks = [
 ];
 
 // pricing
+// pricing
 export const plans = [
   {
     name: "STARTER",
-    subtitle: "Best for new and small businesses",
+    subtitle: "Launch Your Growth System",
     price: "$97",
     priceNGN: "₦50,000",
     paymentLink: "https://link.nextaflow.net/payment-link/69d7997d80425dc02fbc690f",
     paymentLinkNGN: "https://link.nextaflow.net/payment-link/69ddfda8557558e89e51f8a4",
     features: [
       "Lead capture forms",
-      "One inbox for messages",
+      "Unified inbox",
       "Appointment booking",
       "Basic automation",
+      "Missed-call text-back",
       "Mobile app access",
       "Email & chat support",
     ],
-    note: "Perfect if you are just getting started.",
+    note: "Stop missing enquiries. Start booking clients.",
     button: "Choose Starter Plan",
   },
   {
     name: "GROWTH",
-    subtitle: "Best for growing businesses",
+    subtitle: "Scale Faster With Smart Automation",
     price: "$197",
     priceNGN: "₦100,000",
     paymentLink: "https://link.nextaflow.net/payment-link/69d79c2480425dc02fbc6917",
     paymentLinkNGN: "https://link.nextaflow.net/payment-link/69ddfe11557558e89e51f8b4",
     features: [
+      "Everything in Starter",
       "Advanced automation",
       "Follow-up sequences",
       "Funnels & landing pages",
-      "Pipeline and lead tracking",
-      "Reporting and insights",
+      "Pipeline tracking",
+      "WhatsApp & SMS",
       "Priority support",
     ],
-    note: "Best choice for steady growth.",
+    note: "Recoup your cost with just 1–2 new clients.",
     button: "Choose Growth Plan",
+    isPopular: true,
   },
   {
     name: "PRO",
-    subtitle: "Best for serious growth and teams",
+    subtitle: "Built for Businesses Ready to Dominate",
     price: "$297",
     priceNGN: "₦150,000",
     paymentLink: "https://link.nextaflow.net/payment-link/69d79bc53116870aaad22d74",
     paymentLinkNGN: "https://link.nextaflow.net/payment-link/69ddfe8380425dc02fbc7d11",
     features: [
+      "Everything in Growth",
       "AI-powered replies",
       "Multi-channel messaging",
       "Team access & roles",
       "Advanced workflows",
-      "Custom setup support",
+      "Voice AI",
+      "White-glove management",
     ],
-    note: "Built for businesses ready to scale.",
-    button: "Choose Pro Plan",
+    note: "Scale revenue without scaling your team.",
+    button: "Choose Growth Plan",
   },
 ];
 
 // industry
 export const industries = [
-  { name: "Med Spas", icon: FaSpa },
-  { name: "Tree Services", icon: RiTreeFill },
-  { name: "Loan Officers", icon: FaHandHoldingUsd },
-  { name: "Funding", icon: HiMiniBuildingLibrary },
-  { name: "Accounting", icon: MdSwitchAccount },
-  { name: "Credit Repair", icon: TbCreditCardRefund },
-  { name: "Construction", icon: LuConstruction },
-  { name: "Real Estate", icon: MdRealEstateAgent },
-  { name: "Fitness & Gym", icon: IoFitness },
-  { name: "Dental", icon: TbDental },
-  { name: "Insurance", icon: RiShieldCheckFill },
+  { name: "Coaches & Consultants", icon: RiTreeFill },
+  { name: "Medical & Dental Clinics", icon: TbDental },
+  { name: "Real Estate Agents", icon: MdRealEstateAgent },
   { name: "Law Firms", icon: VscLaw },
+  { name: "Fitness Studios & Gyms", icon: IoFitness },
+  { name: "Home Services & Construction", icon: LuConstruction },
+  { name: "Insurance Agents", icon: RiShieldCheckFill },
+  { name: "Credit & Finance", icon: FaHandHoldingUsd },
+  { name: "Marketing Agencies", icon: FaArrowsToDot },
   { name: "Septic & Plumbing", icon: MdConstruction },
 ];
 

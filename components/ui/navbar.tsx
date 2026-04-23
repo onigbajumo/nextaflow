@@ -5,7 +5,6 @@ import { usePathname } from "next/navigation";
 import { HiMenu, HiX } from "react-icons/hi";
 import Link from "next/link";
 import Image from "next/image";
-import logo from "@/public/images/Nextaflow.png";
 import Button from "../button";
 
 
@@ -18,18 +17,18 @@ export default function Navbar() {
       <nav
         className={`
           fixed top-0 inset-x-0 z-30
-          bg-[#0f1b19]
+          bg-[#070612]/70 backdrop-blur-xl
           flex items-center justify-between
           px-4 md:px-6 xl:px-12
           h-20
           transition-all duration-500
-          
+          border-b border-white/10
         `}
       >
         {/* Logo */}
         <Link href="/" className="flex items-center">
           <Image
-            src={logo}
+            src="/images/Nextaflow.png"
             alt="Nextaflow logo"
             className="md:h-8 h-5 w-auto"
             width={200}
@@ -50,8 +49,8 @@ export default function Navbar() {
                 className={`px-5 py-1 rounded-full text-sm font-[400] transition-all duration-300
                   ${
                     isActive
-                      ? "bg-[var(--primary)] text-gray-900"
-                      : "text-[var(--tertiary)] hover:text-[var(--primary)]"
+                      ? "bg-[#6366f0]/20 border border-[#6366f0]/45 text-[#b8bcff]"
+                      : "text-[var(--tertiary)] hover:text-[#a6abff]"
                   }`}
               >
                 {link.name}
@@ -62,9 +61,9 @@ export default function Navbar() {
 
         {/* Desktop Button */}
         <div className="hidden lg:block">
-          <Link href="/contact">
-            <Button variant="outline" className="text-white">
-              Get In Touch
+          <Link href="https://link.nextaflow.net/widget/booking/XchFTkMnL0ZY5QnwUtWN">
+            <Button className="bg-[#6971ff] hover:bg-[#7f86ff] text-white border-none rounded-full px-6 py-2">
+              Get Started
             </Button>
           </Link>
         </div>
@@ -130,9 +129,9 @@ export default function Navbar() {
             );
           })}
 
-          <Link href="/contact" onClick={() => setMenuOpen(false)}>
-            <Button variant="outline" className="text-white w-full">
-              Get In Touch
+          <Link href="https://link.nextaflow.net/widget/booking/XchFTkMnL0ZY5QnwUtWN" onClick={() => setMenuOpen(false)}>
+            <Button className="bg-[#6366f0] text-white w-full border-none">
+              Start Free
             </Button>
           </Link>
         </div>

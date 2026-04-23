@@ -14,6 +14,7 @@ interface AnimatedItemProps {
   children: ReactNode;
   delay?: number;
   index: number;
+  className?: string;
   onMouseEnter?: MouseEventHandler<HTMLDivElement>;
   onClick?: MouseEventHandler<HTMLDivElement>;
 }
@@ -22,6 +23,7 @@ const AnimatedItem: React.FC<AnimatedItemProps> = ({
   children,
   delay = 0,
   index,
+  className,
   onMouseEnter,
   onClick,
 }) => {
@@ -36,7 +38,7 @@ const AnimatedItem: React.FC<AnimatedItemProps> = ({
       initial={{ scale: 0.7, opacity: 0 }}
       animate={inView ? { scale: 1, opacity: 1 } : { scale: 0.7, opacity: 0 }}
       transition={{ duration: 0.2, delay }}
-      className="mb-4 cursor-pointer"
+      className={`mb-4 cursor-pointer${className ? ` ${className}` : ""}`}
     >
       {children}
     </motion.div>

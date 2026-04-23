@@ -3,7 +3,14 @@
     "allow": [
       "Bash(npm install:*)",
       "mcp__ide__getDiagnostics",
-      "Bash(npm run:*)"
+      "Bash(npm run:*)",
+      "Bash(grep -n \"alt=\" \"/c/Users/user/Desktop/Edoubleone Project/nextaflowFrontend/components/ui\"*)",
+      "Bash(grep -v \"alt=\\\\\\\\\"\" | head -20)",
+      "Bash(mkdir -p public/images/logo)",
+      "Bash(mkdir -p public/images/material)",
+      "Bash(cp \"material/Logo Branding/\"* public/images/logo/)",
+      "Bash(cp material/*.jpeg public/images/material/)",
+      "Bash(timeout 120 bash -c 'while [ -f .next/lock ]; do sleep 2; done; echo \"lock released\"')"
     ]
   }
 }

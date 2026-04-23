@@ -1,153 +1,101 @@
 "use client";
+
 import { FaInstagram, FaLinkedin } from "react-icons/fa";
 import { MdLocationOn, MdEmail, MdPhone } from "react-icons/md";
 import { AnimatedItem } from "../animatedItem";
 import Button from "../button";
 import Image from "next/image";
-import logo from "@/public/images/Nextaflow.png";
 import Link from "next/link";
-
+import CyberGrid from "../CyberGrid";
+import SpeedLights from "../SpeedLights";
 
 export default function Footer() {
   return (
-    <>
-      <hr className="border-t border-white/7 my-12" />
-      <footer className="bg-white/2 pt-6 text-gray-300 h-full mt-[7rem]">
-        <div className="md:px-6 xl:px-12 px-4 pt-16">
-          {/* Top Section */}
-          <div className="grid md:grid-cols-3 grid-cols-1 md:gap-12 border-b border-white/7 pb-14">
+    <footer className="relative text-gray-400 pt-24 pb-12 overflow-hidden" style={{backgroundImage: "url('/images/netbg2.png')", backgroundSize: "cover", backgroundPosition: "center"}}>
+      <div className="absolute inset-0 bg-black/85 z-0" />
+      {/* Background Visuals */}
+      <CyberGrid opacity={0.08} color="rgba(99, 102, 240, 0.15)" />
+      <SpeedLights className="opacity-10" />
+      
+      <div className="max-w-7xl mx-auto px-4 md:px-6 xl:px-12 relative z-10">
+        <div className="grid grid-cols-1 lg:grid-cols-4 gap-12 mb-20">
+          {/* BRANDING COLUMN */}
+          <div className="lg:col-span-2">
             <AnimatedItem index={0} delay={0.05}>
-              {/* logo */}
-              <div className="max-w-xl">
+              <Link href="/">
                 <Image
-                  src={logo}
+                  src="/images/Nextaflow.png"
                   alt="Nextaflow Logo"
-                  className="md:h-8 h-5 w-auto"
+                  className="h-10 w-auto mb-8"
                   width={200}
-                  height={200}
+                  height={50}
                 />
-                <p className="mt-4 max-w-sm lg:text-[16px] text-[13px] font-[300] text-[var(--tertiary)]">
-                  NextaFlow is an all-in-one CRM and automation platform
-                  designed to help businesses grow without juggling multiple
-                  tools. We don’t just give you the software — we set it up for
-                  you.
-                </p>
-              </div>
-            </AnimatedItem>
-            <AnimatedItem index={1} delay={0.1}>
-              {/* Contact Info */}
-              <div className="space-y-2 text-[var(--tertiary)] pt-8 md:pt-0">
-                <h2>Address</h2>
-                <div className="flex items-center gap-2">
-                  <MdLocationOn size={20} />
-                  <span className="font-[300] max-w-sm lg:text-[16px] text-[13px]">
-                    {" "}
-                    7404 Executive place, Lanham MD 20706, United States
-                  </span>
-                </div>
-                <div className="flex items-center gap-2">
-                  <MdEmail size={20} />
-                  <span className="font-[300] lg:text-[16px] text-[13px]">
-                    info@edoubleone.net
-                  </span>
-                </div>
-                <div className="flex items-center gap-2">
-                  <MdPhone size={20} />
-                  <span className="font-[300] lg:text-[16px] text-[13px]">
-                    +1 (202) 971-0392
-                  </span>
-                </div>
-              </div>
-            </AnimatedItem>
-
-            <div className="flex-col flex md:mt-0 mt-8">
-              {/* Signup */}
-              <Link href="/contact" className="text-center md:text-right">
-                <Button variant="primary">Get In Touch</Button>
               </Link>
-              <AnimatedItem index={2} delay={0.15}>
-                {/* Social Icons */}
-                <div className="flex gap-4 items-center mt-4">
-                  <h2 className="text-gray-300 lg:text-sm text-[13px] font-[400] uppercase">
-                    Follow Us :
-                  </h2>
-                  <div className="flex justify-center gap-4">
-                    {/* Twitter */}
-                    {/* <a
-                      href="https://x.com/edoubleoneinc?t=lrNy6KIiT9EGCUUO2fVenw&s=09"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="bg-black text-white h-8 w-8 flex items-center justify-center rounded-full border border-transparent transition-all duration-300 hover:bg-black hover:text-white hover:scale-110 cursor-pointer"
-                    >
-                      <FaTwitter size={16} />
-                    </a> */}
-
-                    {/* Instagram */}
-                    <a
-                      href="https://www.instagram.com/edoubleone_nextaflow?igsh=MXRlZGoyMHp1ZW0yMQ%3D%3D&utm_source=qr"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="bg-black text-white h-8 w-8 flex items-center justify-center rounded-full border border-transparent transition-all duration-300 hover:bg-black hover:text-white hover:scale-110 cursor-pointer"
-                    >
-                      <FaInstagram size={16} />
-                    </a>
-
-                    {/* LinkedIn */}
-                    <a
-                      href="https://www.linkedin.com/company/e-double-one-inc/posts/?feedView=all"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="bg-black text-white h-8 w-8 flex items-center justify-center rounded-full border border-transparent transition-all duration-300 hover:bg-black hover:text-white hover:scale-110 cursor-pointer"
-                    >
-                      <FaLinkedin size={16} />
-                    </a>
-                  </div>
-                </div>
-              </AnimatedItem>
-            </div>
-          </div>
-          <AnimatedItem index={4} delay={0.25}>
-            {/* Divider */}
-            <div className=" pt-24 text-center text-[13px] text-[#1a1a1a] font-[200]">
-              © 2026 NextaFlow. All rights reserved.
-            </div>
-          </AnimatedItem>
-          <div className="flex flex-col items-center justify-center space-y-4 text-center">
-            {/* Powered by */}
-            <AnimatedItem index={5} delay={0.35}>
-              <p className="text-sm font-[300] text-[var(--tertiary)]">
-                Powered by:&nbsp;
-                <a
-                  href="http://edoubleone.net/"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  <span className="text-[#6366f1] font-[500]">
-                    Edoubleone.net
-                  </span>
-                </a>
+              <p className="md:text-lg text-gray-400 font-[300] max-w-md leading-relaxed mb-8">
+                Your business growth shouldn’t feel like a second job. Nextaflow automates your revenue engine so you can focus on what you do best.
               </p>
-            </AnimatedItem>
-
-            {/* Links */}
-            <AnimatedItem index={6} delay={0.45}>
-              <div className="flex items-center font-[300] space-x-3 text-sm text-[var(--tertiary)]">
-                <a href="/privacy-policy" className="underline text-[13px]">
-                  Privacy Policy
+              <div className="flex gap-4">
+                <a href="https://www.instagram.com/edoubleone_nextaflow" target="_blank" rel="noreferrer" className="w-10 h-10 rounded-full bg-white/5 flex items-center justify-center hover:bg-[var(--primary)] hover:text-black transition-all">
+                  <FaInstagram />
                 </a>
-                <span className="text-[#1a1a1a]">|</span>
-                <a href="/terms-of-service" className="underline text-[13px]">
-                  Terms of Service
-                </a>
-                <span className="text-[#1a1a1a]">|</span>
-                <a href="/security-policy" className="underline text-[13px]">
-                  Security Policy
+                <a href="https://www.linkedin.com/company/e-double-one-inc" target="_blank" rel="noreferrer" className="w-10 h-10 rounded-full bg-white/5 flex items-center justify-center hover:bg-[var(--primary)] hover:text-black transition-all">
+                  <FaLinkedin />
                 </a>
               </div>
+            </AnimatedItem>
+          </div>
+
+          {/* QUICK LINKS */}
+          <div>
+            <AnimatedItem index={1} delay={0.1}>
+              <h4 className="text-white font-bold mb-6 text-lg">Product</h4>
+              <ul className="space-y-4 font-[300]">
+                <li><Link href="/services" className="hover:text-[var(--primary)] transition-colors">Features</Link></li>
+                <li><Link href="/pricing" className="hover:text-[var(--primary)] transition-colors">Pricing</Link></li>
+                <li><Link href="/contact" className="hover:text-[var(--primary)] transition-colors">Book a Demo</Link></li>
+              </ul>
+            </AnimatedItem>
+          </div>
+
+          {/* CONTACT */}
+          <div>
+            <AnimatedItem index={2} delay={0.15}>
+              <h4 className="text-white font-bold mb-6 text-lg">Contact Us</h4>
+              <ul className="space-y-4 font-[300] text-sm">
+                <li className="flex gap-3">
+                  <MdLocationOn className="text-[var(--primary)] shrink-0" size={20} />
+                  <span>7404 Executive place, Lanham MD 20706</span>
+                </li>
+                <li className="flex gap-3">
+                  <MdEmail className="text-[var(--primary)] shrink-0" size={18} />
+                  <span>info@edoubleone.net</span>
+                </li>
+                <li className="flex gap-3">
+                  <MdPhone className="text-[var(--primary)] shrink-0" size={18} />
+                  <span>+1 (202) 971-0392</span>
+                </li>
+              </ul>
             </AnimatedItem>
           </div>
         </div>
-      </footer>
-    </>
+
+        {/* BOTTOM BAR */}
+        <div className="pt-12 border-t border-white/5 flex flex-col md:flex-row justify-between items-center gap-8">
+          <p className="text-sm font-[300]">
+            © 2026 Nextaflow. Licensed under Edoubleone.
+          </p>
+          
+          <div className="flex flex-wrap justify-center gap-6 text-xs uppercase tracking-widest font-bold">
+            <Link href="/privacy-policy" className="hover:text-white">Privacy</Link>
+            <Link href="/terms-of-service" className="hover:text-white">Terms</Link>
+            <Link href="/security-policy" className="hover:text-white">Security</Link>
+          </div>
+
+          <div className="text-sm font-[300]">
+            Powered by <a href="http://edoubleone.net/" target="_blank" rel="noreferrer" className="text-[var(--accent)] font-bold">Edoubleone.net</a>
+          </div>
+        </div>
+      </div>
+    </footer>
   );
 }
