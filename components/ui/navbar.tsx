@@ -5,7 +5,6 @@ import { usePathname } from "next/navigation";
 import { HiMenu, HiX } from "react-icons/hi";
 import Link from "next/link";
 import Image from "next/image";
-import Button from "../button";
 
 
 export default function Navbar() {
@@ -17,7 +16,7 @@ export default function Navbar() {
       <nav
         className={`
           fixed top-0 inset-x-0 z-30
-          bg-[#070612]/70 backdrop-blur-xl
+          bg-[#04091f]/80 backdrop-blur-xl
           flex items-center justify-between
           px-4 md:px-6 xl:px-12
           h-20
@@ -61,11 +60,16 @@ export default function Navbar() {
 
         {/* Desktop Button */}
         <div className="hidden lg:block">
-          <Link href="https://link.nextaflow.net/widget/booking/XchFTkMnL0ZY5QnwUtWN">
-            <Button className="bg-[#6971ff] hover:bg-[#7f86ff] text-white border-none rounded-full px-6 py-2">
-              Get Started
-            </Button>
-          </Link>
+          <div className="relative inline-block group/btn">
+            <div className="absolute w-full h-[calc(100%+3px)] right-[-7px] top-[-9px] bg-[#a3e635]/25 group-hover/btn:bg-[#a3e635]/45 transition-colors duration-300 -z-10" />
+            <Link
+              href="https://link.nextaflow.net/widget/booking/XchFTkMnL0ZY5QnwUtWN"
+              target="_blank"
+              className="relative block bg-transparent border border-[#a3e635] text-white font-bold text-sm leading-6 px-6 py-2.5 select-none"
+            >
+              Get Free Trial
+            </Link>
+          </div>
         </div>
 
         {/* Mobile Menu Button */}
@@ -129,11 +133,17 @@ export default function Navbar() {
             );
           })}
 
-          <Link href="https://link.nextaflow.net/widget/booking/XchFTkMnL0ZY5QnwUtWN" onClick={() => setMenuOpen(false)}>
-            <Button className="bg-[#6366f0] text-white w-full border-none">
-              Start Free
-            </Button>
-          </Link>
+          <div className="relative inline-block group/btn w-full">
+            <div className="absolute w-full h-[calc(100%+3px)] right-[-7px] top-[-9px] bg-[#a3e635]/25 group-hover/btn:bg-[#a3e635]/45 transition-colors duration-300 -z-10" />
+            <Link
+              href="https://link.nextaflow.net/widget/booking/XchFTkMnL0ZY5QnwUtWN"
+              target="_blank"
+              onClick={() => setMenuOpen(false)}
+              className="relative block bg-transparent border border-[#a3e635] text-white font-bold text-base leading-6 px-6 py-3 select-none text-center"
+            >
+              Get Free Trial
+            </Link>
+          </div>
         </div>
       </div>
     </>

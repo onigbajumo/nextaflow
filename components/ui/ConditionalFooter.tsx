@@ -1,10 +1,7 @@
 "use client";
 
-import { usePathname } from "next/navigation";
-import Footer from "./footer";
+import CtaV2 from "@/components/ui/v2/CtaV2";
 
 export default function ConditionalFooter() {
-  const pathname = usePathname();
-  if (pathname === "/homepage-v2") return null;
-  return <Footer />;
+  return <CtaV2 />;
 }

@@ -4,7 +4,7 @@ import Link from "next/link";
 import Image from "next/image";
 import { motion, useScroll, useTransform } from "framer-motion";
 import { useRef } from "react";
-import dashboardImg from "@/material/Dashboard overview UI.jpeg";
+import dashboardImg from "@/material/CRMSales Pipeline UI.jpeg";
 
 export default function HeroV2() {
   const sectionRef = useRef<HTMLElement | null>(null);
